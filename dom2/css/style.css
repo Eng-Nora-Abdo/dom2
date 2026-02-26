@@ -1,0 +1,48 @@
+
+.item {
+    position: relative ;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.text-item {
+    text-align: center;
+    background-color: white ;
+    position: absolute;
+    width: 80%;
+    left: 10%;
+    bottom: 20px;
+}
+
+.light-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.light-box {
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+    position: relative;
+    width: 50%;
+    height: 700px;
+    background-image: url(../images/portfolio-1.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+.light-box i {
+    font-size: 1.2rem;
+    margin: 0.5rem;
+    cursor: pointer;
+}
+#close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
